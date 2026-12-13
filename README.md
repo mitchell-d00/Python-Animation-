@@ -116,3 +116,7 @@ See [Spectral Skull instructions](README_SPECTRAL.md) and [transparent GIF outpu
 python -m pip install -e .
 python -m spectral_skull --source spectral_skull/assets_source.jpg --output renders/spectral_skull.gif --size 768 --fps 25 --apng renders/spectral_skull.png
 ```
+
+## License
+
+Original project material is available under the [MIT License](LICENSE). Third-party material retains its own notices. See [license scope and retained grants](LICENSE_SCOPE.md).
